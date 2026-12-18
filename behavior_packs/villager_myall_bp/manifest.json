@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Villager MyAll Helper BP",
+    "description": "Custom helper villager that mines, farms, protects, hunts, gathers, lights, stores and equips items.",
+    "uuid": "1a2b3c4d-0001-4000-8000-123456789abc",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "1a2b3c4d-0002-4000-8000-123456789abc",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "1a2b3c4d-0003-4000-8000-123456789abc",
+      "entry": "scripts/main.js",
+      "version": "1.0.0",
+      "dependencies": [
+        {
+          "module_name": "@minecraft/server",
+          "version": "2.9.0"
+        }
+      ]
+    }
+  ]
+}

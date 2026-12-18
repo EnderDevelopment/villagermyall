@@ -1,0 +1,22 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "myall:villager_helper",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/villager_myall"
+      },
+      "geometry": {
+        "default": "geometry.villager_v2"
+      },
+      "spawn_egg": {
+        "base_color": "#5c4833",
+        "overlay_color": "#3aa657"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

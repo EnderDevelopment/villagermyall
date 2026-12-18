@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Villager MyAll Helper RP",
+    "description": "Resources for the Villager MyAll helper.",
+    "uuid": "2b3c4d5e-0001-4000-8000-123456789abc",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "2b3c4d5e-0002-4000-8000-123456789abc",
+      "version": [1, 0, 0]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "myall:villager_helper",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false,
+      "scripts": {
+        "animate": []
+      }
+    },
+    "component_groups": {},
+    "components": {
+      "minecraft:type_family": {
+        "family": ["villager_myall", "helper", "mob"]
+      },
+      "minecraft:nameable": {
+        "always_show": true,
+        "allow_name_tag_renaming": true
+      },
+      "minecraft:health": {
+        "value": 20,
+        "max": 20
+      },
+      "minecraft:attack": {
+        "damage": 8
+      },
+      "minecraft:physics": {},
+      "minecraft:collision_box": {
+        "width": 0.6,
+        "height": 1.9
+      },
+      "minecraft:movement": {
+        "value": 0.35
+      },
+      "minecraft:navigation.walk": {
+        "can_path_over_water": false,
+        "avoid_water": true
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:can_climb": {},
+      "minecraft:breathable": {
+        "total_supply": 15,
+        "suffocate_time": 0
+      },
+      "minecraft:despawn": {
+        "despawn_from_distance": false
+      },
+      "minecraft:persistent": {},
+      "minecraft:knockback_resistance": {
+        "value": 0.3
+      },
+      "minecraft:follow_range": {
+        "value": 48
+      },
+      "minecraft:loot": {
+        "table": "loot_tables/entities/villager_myall.json"
+      },
+      "minecraft:behavior.melee_box_attack": {
+        "priority": 2,
+        "speed_multiplier": 1.25,
+        "track_target": true,
+        "cooldown_time": 1,
+        "reach_multiplier": 1.5
+      },
+      "minecraft:behavior.nearest_attackable_target": {
+        "priority": 1,
+        "must_see": true,
+        "reselect_targets": true,
+        "within_radius": 24,
+        "entity_types": [
+          {
+            "filters": {
+              "any_of": [
+                { "test": "is_family", "subject": "other", "value": "monster" },
+                { "test": "is_family", "subject": "other", "value": "mob" }
+              ],
+              "none_of": [
+                { "test": "is_family", "subject": "other", "value": "villager_myall" },
+                { "test": "is_family", "subject": "other", "value": "player" },
+                { "test": "is_family", "subject": "other", "value": "villager" },
+                { "test": "is_family", "subject": "other", "value": "civil" }
+              ]
+            },
+            "max_dist": 24
+          }
+        ]
+      },
+      "minecraft:behavior.hurt_by_target": {
+        "priority": 1
+      },
+      "minecraft:behavior.random_stroll": {
+        "priority": 7,
+        "speed_multiplier": 0.8
+      },
+      "minecraft:behavior.look_at_player": {
+        "priority": 8,
+        "look_distance": 8
+      },
+      "minecraft:behavior.random_look_around": {
+        "priority": 9
+      },
+      "minecraft:environment_sensor": {
+        "triggers": []
+      },
+      "minecraft:equipment": {
+        "main_hand": "any",
+        "off_hand": "any",
+        "armor_slot": "any"
+      },
+      "minecraft:inventory": {
+        "inventory_size": 27,
+        "can_be_siphoned_from": true,
+        "private": false
+      },
+      "minecraft:ageable": {
+        "grow_up": {
+          "event": "",
+          "filters": {}
+        }
+      }
+    },
+    "events": {}
+  }
+}
